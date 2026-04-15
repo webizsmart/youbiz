@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Vibe Radar | AI 글로벌 리액션 자동화</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.0/lucide.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #ff4d4d, #f9cb28);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .animate-pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+    </style>
+</head>
+<body class="bg-[#0f1115] text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center bg-[#0f1115]/80 backdrop-blur-md">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-gradient-to-tr from-red-500 to-yellow-500 rounded-lg flex items-center justify-center">
+                <i data-lucide="zap" class="text-white w-5 h-5"></i>
+            </div>
+            <span class="font-bold text-xl tracking-tighter">K-VIBE <span class="text-red-500">RADAR</span></span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-gray-400">
+            <a href="#concept" class="hover:text-white transition-colors">컨셉</a>
+            <a href="#workflow" class="hover:text-white transition-colors">워크플로우</a>
+            <a href="#dashboard" class="hover:text-white transition-colors">대시보드</a>
+            <a href="#strategy" class="hover:text-white transition-colors">수익모델</a>
+        </div>
+        <button class="bg-white text-black px-4 py-2 rounded-full text-sm font-bold hover:bg-red-500 hover:text-white transition-all">
+            시작하기
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/20 text-red-500 text-xs font-bold mb-6">
+            <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+            </span>
+            2026 NEXT-GEN YOUTUBE AUTOMATION
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+            외국인의 반응을 <br> <span class="gradient-text">수익으로 자동 전환</span>
+        </h1>
+        <p class="text-gray-400 max-w-2xl mx-auto mb-10 text-lg">
+            기계가 찾고 사람이 다듬는다. AI를 활용해 글로벌 한국 반응을 수집하고, <br>
+            문화적 배경을 큐레이션하여 독창적인 수익화 채널을 구축합니다.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <button class="bg-red-600 px-8 py-4 rounded-xl font-bold text-lg hover:bg-red-700 transition-all flex items-center justify-center gap-2">
+                자동화 엔진 가동 <i data-lucide="play" class="w-5 h-5"></i>
+            </button>
+            <button class="bg-gray-800 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-700 transition-all">
+                기획서 다운로드
+            </button>
+        </div>
+    </section>
+
+    <!-- Concept Cards -->
+    <section id="concept" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="card-glass p-8 rounded-3xl">
+                <div class="w-12 h-12 bg-blue-500/20 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="target" class="text-blue-500"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">정교한 포지셔닝</h3>
+                <p class="text-gray-400 leading-relaxed">단순 리액션 영상이 아닌, 외국인들이 열광하는 문화적 배경을 짚어주는 인텔리전스 정보 채널.</p>
+            </div>
+            <div class="card-glass p-8 rounded-3xl">
+                <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="cpu" class="text-purple-500"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Gemini 1.5 분석</h3>
+                <p class="text-gray-400 leading-relaxed">AI가 실시간으로 화제성 지수를 파악하고 외국인이 놀란 포인트를 3가지로 자동 요약.</p>
+            </div>
+            <div class="card-glass p-8 rounded-3xl">
+                <div class="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="shield-check" class="text-green-500"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">저작권 방어 시스템</h3>
+                <p class="text-gray-400 leading-relaxed">공정 이용 가이드라인을 준수하는 자동 컷 편집 및 고유 나레이션 합성 엔진 탑재.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Simulation Dashboard -->
+    <section id="dashboard" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="mb-12 flex justify-between items-end">
+            <div>
+                <h2 class="text-3xl font-bold mb-2">실시간 데이터 수집 현황</h2>
+                <p class="text-gray-400">현재 n8n 엔진이 탐색 중인 글로벌 한국 트렌드 소스</p>
+            </div>
+            <div class="text-sm font-mono text-green-500 animate-pulse-slow">
+                ● LIVE ENGINE RUNNING
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Source Monitoring -->
+            <div class="bg-black/40 rounded-3xl border border-white/5 overflow-hidden">
+                <div class="p-6 border-b border-white/5 bg-white/5 flex justify-between items-center">
+                    <h4 class="font-bold flex items-center gap-2"><i data-lucide="search" class="w-4 h-4"></i> 실시간 소스 탐색</h4>
+                    <span class="text-xs text-gray-500">Last update: 1m ago</span>
+                </div>
+                <div class="p-6 space-y-4">
+                    <div class="flex items-center gap-4 p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="w-20 h-12 bg-gray-800 rounded-md overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400&q=80" alt="Seoul" class="w-full h-full object-cover opacity-50">
+                        </div>
+                        <div class="flex-1">
+                            <div class="text-sm font-bold truncate">I tried Korean Convenience Store for 24h</div>
+                            <div class="text-xs text-gray-500">조회수 24.1만 • 미국 • 리액션 강도: 높음</div>
+                        </div>
+                        <span class="px-2 py-1 bg-green-500/20 text-green-500 text-[10px] font-bold rounded">추천</span>
+                    </div>
+                    <div class="flex items-center gap-4 p-3 rounded-xl bg-white/5 border border-white/5 opacity-70">
+                        <div class="w-20 h-12 bg-gray-800 rounded-md overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?w=400&q=80" alt="Food" class="w-full h-full object-cover opacity-50">
+                        </div>
+                        <div class="flex-1">
+                            <div class="text-sm font-bold truncate">Why Korea has the best delivery food</div>
+                            <div class="text-xs text-gray-500">조회수 12.5만 • 영국 • 정보성: 높음</div>
+                        </div>
+                        <span class="px-2 py-1 bg-yellow-500/20 text-yellow-500 text-[10px] font-bold rounded">분석중</span>
+                    </div>
+                    <div class="flex items-center gap-4 p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="w-20 h-12 bg-gray-800 rounded-md overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1571401835393-8c5f3b39c3a9?w=400&q=80" alt="Train" class="w-full h-full object-cover opacity-50">
+                        </div>
+                        <div class="flex-1">
+                            <div class="text-sm font-bold truncate">Subway in Korea is from 2077</div>
+                            <div class="text-xs text-gray-500">조회수 89.2만 • 독일 • 리액션 강도: 매우 높음</div>
+                        </div>
+                        <span class="px-2 py-1 bg-green-500/20 text-green-500 text-[10px] font-bold rounded">추천</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Script Generation Simulation -->
+            <div class="bg-black/40 rounded-3xl border border-white/5 overflow-hidden">
+                <div class="p-6 border-b border-white/5 bg-white/5 flex justify-between items-center">
+                    <h4 class="font-bold flex items-center gap-2"><i data-lucide="file-text" class="w-4 h-4"></i> AI 대본 생성 엔진 (Gemini 1.5)</h4>
+                </div>
+                <div class="p-8 font-mono text-sm leading-relaxed text-blue-300">
+                    <p class="mb-2 text-gray-500"># System: Target Video ID [DE_0415] Analysing...</p>
+                    <p class="mb-4 text-green-400"># Analysis Completed. Points: Safety, 24h Culture, Tech.</p>
+                    <p class="text-white">"독일인 여행자 루카스가 서울 밤거리에서 가장 놀란 건 무엇이었을까요? 바로 테이블 위에 지갑을 두고 화장실을 가도 아무도 훔쳐가지 않는 '한국형 양심 치안'이었습니다. 유럽에서는 상상도 못할 일이라며 경악을 금치 못했는데요..."</p>
+                    <div class="mt-6 flex gap-2">
+                        <div class="px-2 py-1 rounded bg-blue-500/20 text-blue-400 text-[10px]">나레이션: 진중함</div>
+                        <div class="px-2 py-1 rounded bg-blue-500/20 text-blue-400 text-[10px]">자막: 하이라이트 적용</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategy Section -->
+    <section id="strategy" class="py-20 px-6 bg-white text-black">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 text-center">수익화 및 성장 로드맵</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="border-t-4 border-black pt-6">
+                    <span class="text-6xl font-black opacity-10">01</span>
+                    <h4 class="text-xl font-bold mt-4 mb-2">Shorts 유입</h4>
+                    <p class="text-gray-600 text-sm">쇼츠로 하루 2만 명 이상의 잠재 시청자를 확보하고 구독자를 급성장시킵니다.</p>
+                </div>
+                <div class="border-t-4 border-black pt-6">
+                    <span class="text-6xl font-black opacity-10">02</span>
+                    <h4 class="text-xl font-bold mt-4 mb-2">Long-form 전환</h4>
+                    <p class="text-gray-600 text-sm">심층 문화 분석 영상을 통해 시청 시간을 확보하고 광고 수익을 극대화합니다.</p>
+                </div>
+                <div class="border-t-4 border-black pt-6">
+                    <span class="text-6xl font-black opacity-10">03</span>
+                    <h4 class="text-xl font-bold mt-4 mb-2">Global Dubbing</h4>
+                    <p class="text-gray-600 text-sm">AI 다국어 더빙으로 미국, 일본 시장에 동시 송출하여 CPM 수익을 3배로 높입니다.</p>
+                </div>
+                <div class="border-t-4 border-black pt-6">
+                    <span class="text-6xl font-black opacity-10">04</span>
+                    <h4 class="text-xl font-bold mt-4 mb-2">Affiliate Marketing</h4>
+                    <p class="text-gray-600 text-sm">영상 속 한국 제품 구매 링크를 통해 직접적인 제휴 마케팅 수익을 창출합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5 text-center text-gray-500 text-sm">
+        <div class="flex justify-center gap-6 mb-8">
+            <i data-lucide="youtube" class="hover:text-red-500 cursor-pointer"></i>
+            <i data-lucide="instagram" class="hover:text-pink-500 cursor-pointer"></i>
+            <i data-lucide="twitter" class="hover:text-blue-400 cursor-pointer"></i>
+            <i data-lucide="mail" class="hover:text-white cursor-pointer"></i>
+        </div>
+        <p>&copy; 2026 K-Vibe Radar Project. Built with AI Intelligence.</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
